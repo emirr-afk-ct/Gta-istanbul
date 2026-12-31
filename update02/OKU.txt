@@ -1,0 +1,7 @@
+GTA ISTANBUL – GUNCEL PAKET
+1) Godot 4.4.1 ile project.godot dosyasini ac.
+2) F5 ile ana test sahnesini calistir.
+3) PC: WASD hareket, E etkilesim/araca bin-in, W gaz, S fren, A-D direksiyon.
+4) Telefon: yatay tut; sol joystick, sag alan kamera, ekrandaki gaz/fren/direksiyon ve etkilesim tuslari.
+5) Web export icin export_presets.cfg ve .github/workflows/web.yml kullanilir. Bu ZIP icinde derlenmis WASM/PCK bulunmaz.
+NOT: Bu ortamda Godot kurulu olmadigi icin motor ici calistirma testi yapilmamistir. Godot 4.4.1 ile acip test etmeden yayinlama.
