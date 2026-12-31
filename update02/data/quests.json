@@ -1,0 +1,704 @@
+[
+  {
+    "id": "ana1",
+    "type": "main",
+    "chapter": 1,
+    "title": "Bölüm 1: İstanbul'a İlk Adım",
+    "giver": "n0",
+    "target": "n1",
+    "text": "Hasan Amca senden kafedeki Elif'e selam götürmeni istiyor.",
+    "requires": "",
+    "choices": [
+      {
+        "label": "Dürüst ve dikkatli ilerle",
+        "reward": 150,
+        "rel": 10,
+        "result": "Güven kazandın. Yeni fırsatlar açıldı."
+      },
+      {
+        "label": "Hızlı kazanç peşinde ol",
+        "reward": 220,
+        "rel": -3,
+        "result": "Daha fazla para kazandın ama herkes sana güvenmiyor."
+      }
+    ]
+  },
+  {
+    "id": "ana2",
+    "type": "main",
+    "chapter": 2,
+    "title": "Bölüm 2: İlk İş Görüşmesi",
+    "giver": "n1",
+    "target": "n2",
+    "text": "Elif, Murat Usta'nın şoför aradığını söylüyor.",
+    "requires": "ana1",
+    "choices": [
+      {
+        "label": "Dürüst ve dikkatli ilerle",
+        "reward": 200,
+        "rel": 10,
+        "result": "Güven kazandın. Yeni fırsatlar açıldı."
+      },
+      {
+        "label": "Hızlı kazanç peşinde ol",
+        "reward": 265,
+        "rel": -3,
+        "result": "Daha fazla para kazandın ama herkes sana güvenmiyor."
+      }
+    ]
+  },
+  {
+    "id": "ana3",
+    "type": "main",
+    "chapter": 3,
+    "title": "Bölüm 3: İlk Mesai",
+    "giver": "n2",
+    "target": "n3",
+    "text": "Murat Usta senden mahalledeki teslimatı tamamlamanı istiyor.",
+    "requires": "ana2",
+    "choices": [
+      {
+        "label": "Dürüst ve dikkatli ilerle",
+        "reward": 250,
+        "rel": 10,
+        "result": "Güven kazandın. Yeni fırsatlar açıldı."
+      },
+      {
+        "label": "Hızlı kazanç peşinde ol",
+        "reward": 310,
+        "rel": -3,
+        "result": "Daha fazla para kazandın ama herkes sana güvenmiyor."
+      }
+    ]
+  },
+  {
+    "id": "ana4",
+    "type": "main",
+    "chapter": 4,
+    "title": "Bölüm 4: Yeni Çevre",
+    "giver": "n3",
+    "target": "n4",
+    "text": "Yeni tanıştığın Deniz seni çarşıdaki esnafla tanıştıracak.",
+    "requires": "ana3",
+    "choices": [
+      {
+        "label": "Dürüst ve dikkatli ilerle",
+        "reward": 300,
+        "rel": 10,
+        "result": "Güven kazandın. Yeni fırsatlar açıldı."
+      },
+      {
+        "label": "Hızlı kazanç peşinde ol",
+        "reward": 355,
+        "rel": -3,
+        "result": "Daha fazla para kazandın ama herkes sana güvenmiyor."
+      }
+    ]
+  },
+  {
+    "id": "ana5",
+    "type": "main",
+    "chapter": 5,
+    "title": "Bölüm 5: Büyük Fırsat",
+    "giver": "n4",
+    "target": "n5",
+    "text": "Bir dükkânın işletme devri için gerekli bilgileri öğren.",
+    "requires": "ana4",
+    "choices": [
+      {
+        "label": "Dürüst ve dikkatli ilerle",
+        "reward": 350,
+        "rel": 10,
+        "result": "Güven kazandın. Yeni fırsatlar açıldı."
+      },
+      {
+        "label": "Hızlı kazanç peşinde ol",
+        "reward": 400,
+        "rel": -3,
+        "result": "Daha fazla para kazandın ama herkes sana güvenmiyor."
+      }
+    ]
+  },
+  {
+    "id": "ana6",
+    "type": "main",
+    "chapter": 6,
+    "title": "Bölüm 6: Kendi İşim",
+    "giver": "n5",
+    "target": "n6",
+    "text": "İşletme için ilk tedarikçinle anlaş.",
+    "requires": "ana5",
+    "choices": [
+      {
+        "label": "Dürüst ve dikkatli ilerle",
+        "reward": 400,
+        "rel": 10,
+        "result": "Güven kazandın. Yeni fırsatlar açıldı."
+      },
+      {
+        "label": "Hızlı kazanç peşinde ol",
+        "reward": 445,
+        "rel": -3,
+        "result": "Daha fazla para kazandın ama herkes sana güvenmiyor."
+      }
+    ]
+  },
+  {
+    "id": "ana7",
+    "type": "main",
+    "chapter": 7,
+    "title": "Bölüm 7: Zor Kararlar",
+    "giver": "n6",
+    "target": "n7",
+    "text": "İşletmenin geleceği için iki teklif arasında karar ver.",
+    "requires": "ana6",
+    "choices": [
+      {
+        "label": "Dürüst ve dikkatli ilerle",
+        "reward": 450,
+        "rel": 10,
+        "result": "Güven kazandın. Yeni fırsatlar açıldı."
+      },
+      {
+        "label": "Hızlı kazanç peşinde ol",
+        "reward": 490,
+        "rel": -3,
+        "result": "Daha fazla para kazandın ama herkes sana güvenmiyor."
+      }
+    ]
+  },
+  {
+    "id": "ana8",
+    "type": "main",
+    "chapter": 8,
+    "title": "Bölüm 8: İstanbul'da Hayat",
+    "giver": "n7",
+    "target": "n8",
+    "text": "Mahallendeki insanlara teşekkür ziyaretinde bulun.",
+    "requires": "ana7",
+    "choices": [
+      {
+        "label": "Dürüst ve dikkatli ilerle",
+        "reward": 500,
+        "rel": 10,
+        "result": "Güven kazandın. Yeni fırsatlar açıldı."
+      },
+      {
+        "label": "Hızlı kazanç peşinde ol",
+        "reward": 535,
+        "rel": -3,
+        "result": "Daha fazla para kazandın ama herkes sana güvenmiyor."
+      }
+    ]
+  },
+  {
+    "id": "yan01",
+    "type": "side",
+    "title": "Yan Görev: Kafeye Paket",
+    "giver": "n10",
+    "target": "n30",
+    "text": "Kafeye Paket konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": true,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 60,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan02",
+    "type": "side",
+    "title": "Yan Görev: Mahalle Alışverişi",
+    "giver": "n11",
+    "target": "n31",
+    "text": "Mahalle Alışverişi konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 85,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan03",
+    "type": "side",
+    "title": "Yan Görev: Kayıp Anahtar",
+    "giver": "n12",
+    "target": "n32",
+    "text": "Kayıp Anahtar konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 110,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan04",
+    "type": "side",
+    "title": "Yan Görev: Dükkân İlanı",
+    "giver": "n13",
+    "target": "n33",
+    "text": "Dükkân İlanı konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 135,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan05",
+    "type": "side",
+    "title": "Yan Görev: Fotoğraf Teslimi",
+    "giver": "n14",
+    "target": "n34",
+    "text": "Fotoğraf Teslimi konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 160,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan06",
+    "type": "side",
+    "title": "Yan Görev: Yedek Parça",
+    "giver": "n15",
+    "target": "n35",
+    "text": "Yedek Parça konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": true,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 185,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan07",
+    "type": "side",
+    "title": "Yan Görev: Market Kolisi",
+    "giver": "n16",
+    "target": "n36",
+    "text": "Market Kolisi konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 60,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan08",
+    "type": "side",
+    "title": "Yan Görev: Komşu Ziyareti",
+    "giver": "n17",
+    "target": "n37",
+    "text": "Komşu Ziyareti konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 85,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan09",
+    "type": "side",
+    "title": "Yan Görev: Otobüs Durağı Yardımı",
+    "giver": "n18",
+    "target": "n38",
+    "text": "Otobüs Durağı Yardımı konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 110,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan10",
+    "type": "side",
+    "title": "Yan Görev: Kitap Teslimi",
+    "giver": "n19",
+    "target": "n39",
+    "text": "Kitap Teslimi konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 135,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan11",
+    "type": "side",
+    "title": "Yan Görev: Çiçek Siparişi",
+    "giver": "n20",
+    "target": "n40",
+    "text": "Çiçek Siparişi konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": true,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 160,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan12",
+    "type": "side",
+    "title": "Yan Görev: Kargo Takibi",
+    "giver": "n21",
+    "target": "n41",
+    "text": "Kargo Takibi konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 185,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan13",
+    "type": "side",
+    "title": "Yan Görev: Kafe Malzemesi",
+    "giver": "n22",
+    "target": "n42",
+    "text": "Kafe Malzemesi konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 60,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan14",
+    "type": "side",
+    "title": "Yan Görev: Tamir Randevusu",
+    "giver": "n23",
+    "target": "n43",
+    "text": "Tamir Randevusu konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 85,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan15",
+    "type": "side",
+    "title": "Yan Görev: Sahil Fotoğrafı",
+    "giver": "n24",
+    "target": "n44",
+    "text": "Sahil Fotoğrafı konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 110,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan16",
+    "type": "side",
+    "title": "Yan Görev: Emlak Anahtarı",
+    "giver": "n25",
+    "target": "n45",
+    "text": "Emlak Anahtarı konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": true,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 135,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan17",
+    "type": "side",
+    "title": "Yan Görev: Manav Alışverişi",
+    "giver": "n26",
+    "target": "n46",
+    "text": "Manav Alışverişi konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 160,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan18",
+    "type": "side",
+    "title": "Yan Görev: Unutulan Cüzdan",
+    "giver": "n27",
+    "target": "n47",
+    "text": "Unutulan Cüzdan konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 185,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan19",
+    "type": "side",
+    "title": "Yan Görev: Restoran Rezervasyonu",
+    "giver": "n28",
+    "target": "n48",
+    "text": "Restoran Rezervasyonu konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 60,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan20",
+    "type": "side",
+    "title": "Yan Görev: Telefon Teslimi",
+    "giver": "n29",
+    "target": "n49",
+    "text": "Telefon Teslimi konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 85,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan21",
+    "type": "side",
+    "title": "Yan Görev: Ofis Evrakı",
+    "giver": "n10",
+    "target": "n30",
+    "text": "Ofis Evrakı konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": true,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 110,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan22",
+    "type": "side",
+    "title": "Yan Görev: Park Temizliği",
+    "giver": "n11",
+    "target": "n31",
+    "text": "Park Temizliği konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 135,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan23",
+    "type": "side",
+    "title": "Yan Görev: Bisiklet Kontrolü",
+    "giver": "n12",
+    "target": "n32",
+    "text": "Bisiklet Kontrolü konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 160,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan24",
+    "type": "side",
+    "title": "Yan Görev: Fırın Siparişi",
+    "giver": "n13",
+    "target": "n33",
+    "text": "Fırın Siparişi konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 185,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan25",
+    "type": "side",
+    "title": "Yan Görev: Kütüphane Kitabı",
+    "giver": "n14",
+    "target": "n34",
+    "text": "Kütüphane Kitabı konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 60,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan26",
+    "type": "side",
+    "title": "Yan Görev: Küçük Taşıma",
+    "giver": "n15",
+    "target": "n35",
+    "text": "Küçük Taşıma konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": true,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 85,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan27",
+    "type": "side",
+    "title": "Yan Görev: Esnaf Buluşması",
+    "giver": "n16",
+    "target": "n36",
+    "text": "Esnaf Buluşması konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 110,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan28",
+    "type": "side",
+    "title": "Yan Görev: Sokak Hayvanlarına Su",
+    "giver": "n17",
+    "target": "n37",
+    "text": "Sokak Hayvanlarına Su konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 135,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan29",
+    "type": "side",
+    "title": "Yan Görev: Dükkân Sayımı",
+    "giver": "n18",
+    "target": "n38",
+    "text": "Dükkân Sayımı konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 160,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  },
+  {
+    "id": "yan30",
+    "type": "side",
+    "title": "Yan Görev: Mahalle Duyurusu",
+    "giver": "n19",
+    "target": "n39",
+    "text": "Mahalle Duyurusu konusunda yardımına ihtiyacım var. İlgili kişiye uğrayıp işi tamamlar mısın?",
+    "repeatable": false,
+    "choices": [
+      {
+        "label": "Yardım etmeyi kabul et",
+        "reward": 185,
+        "rel": 3,
+        "result": "İş tamamlandı. Mahallede itibar kazandın."
+      }
+    ]
+  }
+]
