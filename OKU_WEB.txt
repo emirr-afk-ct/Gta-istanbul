@@ -1,0 +1,8 @@
+GTA ISTANBUL WEB / MOBIL
+Bu paket kaynak projedir; derlenmis index.html, wasm ve pck dosyalari icermemektedir.
+Godot 4.4.1 + export templates kurulu bir bilgisayarda veya GitHub Actions uzerinden Web export alin.
+GitHub Pages icin Settings > Pages > Source: GitHub Actions sec.
+Mobil: iPhone Safari'de HTTPS uzerinden ac ve telefonu yatay tut.
+Kontroller: sol joystick, sag surukleme kamera, GA Z/FREN, sol-sag direksiyon, ETKILESIM.
+Proje icindeki 120 bina prosedurel olarak olusturulur; NPC'ler moduler mesh karakterlerdir. Harici lisansli asset kullanilmamistir.
+Motor ici test bu ortamda yapilamadi (Godot binary mevcut degil).

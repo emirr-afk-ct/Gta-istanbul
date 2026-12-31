@@ -1,0 +1,22 @@
+config_version=5
+
+[application]
+config/name="GTA Istanbul 0.2 Test"
+run/main_scene="res://update02/Test.tscn"
+
+[autoload]
+EconomyManager="*res://update02/economy_manager.gd"
+NPCManager="*res://update02/npc_manager.gd"
+QuestManager="*res://update02/quest_manager.gd"
+
+[display]
+
+window/size/viewport_width=960
+window/size/viewport_height=540
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
